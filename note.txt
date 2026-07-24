@@ -1,0 +1,43 @@
+personne ok
+chambre ok
+patient ok
+principal ok
+fenetre ok
+game ok
+medicament ok
+daty ok
+prise ok
+ordonnance ok
+docteur mbola ok
+patient+=ordonnance ok
+personne+=vola ok
+visiteur ok
+pharmacie ok
+elevation_chambre_principal ok
+varavarana ok
+etage ok
+affichage automatique complet ok
+ecoute ok
+selectionner ok
+ascenceur ok
+animation ok
+chambre avec elevation ok
+Entrer par la porte ok
+Donner les ordonnances en cours
+
+
+
+
+
+
+Achat des medicaments
+enregistrement dans un fichier de sauvegarde
+
+Sans oublier la notion du temps
+
+
+
+Mbola hatao
+    bouclena le dea tsy tadidiko ny dikan'ty    
+    pharmacien(probable)
+    automatisation des taches dans une chambre
